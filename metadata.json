@@ -1,0 +1,6 @@
+{
+  "name": "GridPulse — Panel Spot Grid",
+  "description": "Panel de control móvil (PWA) para administrar bots de Spot Grid Trading en Bybit, Binance, KuCoin, OKX y Gate.io con 3 grupos de grillas, trailing, reportes y alertas por Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
